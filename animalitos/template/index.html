@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animalitos</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <span class="logo">🐾 Animalitos</span>
+    <div class="nav-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#animales">Animales</a>
+      <a href="#datos">Datos</a>
+    </div>
+  </nav>
+
+  <!-- CARRUSEL -->
+  <section id="inicio" class="hero">
+    <div class="slides" id="slides">
+      <div class="slide s1">
+        <div class="emoji">🐶</div>
+        <h2>Perros</h2>
+        <p>El mejor amigo del humano</p>
+      </div>
+      <div class="slide s2">
+        <div class="emoji">🐬</div>
+        <h2>Delfines</h2>
+        <p>Los más inteligentes del mar</p>
+      </div>
+      <div class="slide s3">
+        <div class="emoji">🦁</div>
+        <h2>Leones</h2>
+        <p>El rey de la selva</p>
+      </div>
+    </div>
+    <button class="arr al" onclick="mv(-1)">&#8249;</button>
+    <button class="arr ar" onclick="mv(1)">&#8250;</button>
+    <div class="dots" id="dots">
+      <button class="dot on" onclick="go(0)"></button>
+      <button class="dot" onclick="go(1)"></button>
+      <button class="dot" onclick="go(2)"></button>
+    </div>
+  </section>
+
+  <!-- ANIMALES -->
+  <section id="animales">
+    <h2 class="sec-title">Nuestros animales</h2>
+    <div class="grid">
+      <div class="card"><div class="a">🐱</div><b>Gato</b><p>Felino doméstico</p></div>
+      <div class="card"><div class="a">🐰</div><b>Conejo</b><p>Pequeño y veloz</p></div>
+      <div class="card"><div class="a">🐻</div><b>Oso</b><p>Mamífero robusto</p></div>
+      <div class="card"><div class="a">🦊</div><b>Zorro</b><p>Muy astuto</p></div>
+      <div class="card"><div class="a">🐧</div><b>Pingüino</b><p>Ave del sur</p></div>
+      <div class="card"><div class="a">🐸</div><b>Rana</b><p>Anfibio saltarín</p></div>
+    </div>
+  </section>
+
+  <!-- DATOS CURIOSOS -->
+  <section id="datos" class="datos">
+    <h2 class="sec-title">Datos curiosos</h2>
+    <div class="dato">🐘 Los elefantes son los únicos animales que no pueden saltar.</div>
+    <div class="dato">🦋 Las mariposas saborean con sus patas.</div>
+    <div class="dato">🐙 Los pulpos tienen tres corazones.</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Animalitos — Hecho con amor 🐾</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/carrusel.js') }}"></script>
+</body>
+</html>
